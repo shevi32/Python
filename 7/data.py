@@ -1,0 +1,3 @@
+DEFAULT_WIDTH = 10
+DEFAULT_HEIGHT = 5
+PROJECT_NAME = "Rectangle Calculator"
